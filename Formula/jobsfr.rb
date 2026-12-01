@@ -3,8 +3,8 @@ class Jobsfr < Formula
 
   desc "Job scraper and Excel application tracker for France"
   homepage "https://github.com/MandalorianY/jobsfr"
-  url "https://github.com/MandalorianY/jobsfr/releases/download/v0.3.1/jobsfr-0.3.1.tar.gz"
-  sha256 "03bccc7b89b42bf053b150101116450dda684ded5e6e74fa46e405975d60ae50"
+  url "https://github.com/MandalorianY/jobsfr/releases/download/v0.3.2/jobsfr-0.3.2.tar.gz"
+  sha256 "79a4a06cb01f4e65c037d10972a002e1167cc889b2f2b8d5eda5ef30b4f95c59"
   license "MIT"
 
   depends_on "uv" => :build
